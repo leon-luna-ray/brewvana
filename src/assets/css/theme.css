@@ -1,0 +1,24 @@
+@theme {
+  --color-paper: #F4F4EF;
+  --color-ink: #24261F;
+  --color-muted: #5F6257;
+  --color-line: #D3D4C9;
+  --color-moss: #36503F;
+
+  --font-sans: 'Zen Kaku Gothic New', system-ui, sans-serif;
+  --font-serif: 'Shippori Mincho', Georgia, serif;
+
+  --ease-soft: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  /* Plays whenever an element appears: when shown, or when its :key changes. */
+  --animate-fade: fade 0.8s var(--ease-soft) backwards;
+  --animate-fade-quick: fade 0.5s var(--ease-soft) backwards;
+
+  @keyframes fade {
+    from { opacity: 0; translate: 0 0.4rem; }
+  }
+}
+
+@utility container {
+  @apply mx-auto w-full max-w-[1040px] px-[1.75rem];
+}

@@ -1,0 +1,53 @@
+@layer base {
+  :root:lang(zh) {
+    --font-sans: 'Noto Sans SC', system-ui, sans-serif;
+    --font-serif: 'Noto Serif SC', Georgia, serif;
+  }
+
+  :root:lang(ko) {
+    --font-sans: 'Noto Sans KR', system-ui, sans-serif;
+    --font-serif: 'Noto Serif KR', Georgia, serif;
+  }
+
+  :root:lang(vi) {
+    --font-sans: 'Be Vietnam Pro', system-ui, sans-serif;
+    --font-serif: 'Noto Serif', Georgia, serif;
+  }
+
+  :root:lang(am) {
+    --font-sans: 'Zen Kaku Gothic New', 'Noto Sans Ethiopic', system-ui, sans-serif;
+    --font-serif: 'Shippori Mincho', 'Noto Serif Ethiopic', Georgia, serif;
+  }
+
+  :root:lang(ar) {
+    --font-sans: 'Zen Kaku Gothic New', 'Noto Sans Arabic', system-ui, sans-serif;
+    --font-serif: 'Shippori Mincho', 'Noto Naskh Arabic', Georgia, serif;
+  }
+
+  body {
+    @apply bg-paper text-ink font-sans;
+  }
+
+  a {
+    @apply underline underline-offset-4;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-moss);
+    outline-offset: 3px;
+  }
+
+  input[type="number"] {
+    appearance: textfield;
+  }
+
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
