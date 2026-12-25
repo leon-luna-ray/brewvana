@@ -54,13 +54,12 @@ pnpm dev
 
 - URL: [https://brewvana.rayluna.app/](https://brewvana.rayluna.app/)
 - App: [https://coffee-ratio.pages.dev/](https://coffee-ratio.pages.dev/)
-- Repo: [https://github.com/leon-luna-ray/brewvana](https://github.com/leon-luna-ray/brewvana)
-- About: [https://rayluna.dev/projects/brewlab](https://rayluna.dev/projects/brewlab)
+- Repo: [https://github.com/leon-luna-ray/brewvana/](https://github.com/leon-luna-ray/brewvana/)
 
 ## Contact
 
 Author: Ray Luna
 
 - E-Mail: leon.luna.ray@gmail.com
-- GitHub: [leon-luna-ray](https://github.com/leon-luna-ray)
+- GitHub: [leon-luna-ray](https://github.com/leon-luna-ray/)
 - Website: [https://www.rayluna.dev/](https://www.rayluna.dev/)
