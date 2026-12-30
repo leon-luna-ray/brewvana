@@ -1,6 +1,6 @@
 # Brewvana
 
-[![Deploy](https://github.com/leon-luna-ray/brewvana/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/leon-luna-ray/brewvana/actions/workflows/deploy.yml)
+[![Deploy to Cloudflare Pages](https://github.com/leon-luna-ray/brewvana/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/leon-luna-ray/brewvana/actions/workflows/deploy.yml)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fbrewvana.rayluna.app&label=website)](https://brewvana.rayluna.app/)
 [![Last commit](https://img.shields.io/github/last-commit/leon-luna-ray/brewvana/main)](https://github.com/leon-luna-ray/brewvana/commits/main)
 [![Node version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fleon-luna-ray%2Fbrewvana%2Fmain%2Fpackage.json&query=%24.engines.node&label=node&color=339933)](./package.json)
